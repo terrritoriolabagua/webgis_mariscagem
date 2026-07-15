@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "circuito_produtivo_01",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "Name": "Gelo- Loja do Mocajituba", "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1999239, -2.4945589, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 2, "Name": "Icatu-Porto do Arraial", "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.0622327, -2.775133, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 3, "Name": "Presidente Juscelino- Porto do Arraial", "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.0640025, -2.9262453, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 4, "Name": "Rosário- Porto do Arraial", "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.2495015, -2.9409235, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 5, "Name": "Anjo da Guarda-Porto do Arraial", "description": "Caravana de marisqueiros orientados por Keila" }, "geometry": { "type": "LineString", "coordinates": [ [ -44.3283863, -2.5525966, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 6, "Name": "Vinhais-Porto do Arraial", "description": "Caravana de marisqueiros orientados por keila" }, "geometry": { "type": "LineString", "coordinates": [ [ -44.2555114, -2.5096222, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 7, "Name": "Centro-Porto do Arrial", "description": "Caravana de marisqueiros orientados por keila " }, "geometry": { "type": "LineString", "coordinates": [ [ -44.2999985, -2.5319056, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 8, "Name": "Anil- Porto do Arraial", "description": "marisqueiros orientados por Keila " }, "geometry": { "type": "LineString", "coordinates": [ [ -44.2419781, -2.5499936, 0.0 ], [ -44.2536575, -2.731456, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 9, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1343271, -2.4812282, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 10, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1342648, -2.4812853, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 11, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.134217, -2.48119, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 12, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1341748, -2.4812529, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 13, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1341554, -2.4811922, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } },
+{ "type": "Feature", "properties": { "fid": 14, "Name": null, "description": null }, "geometry": { "type": "LineString", "coordinates": [ [ -44.1341082, -2.481224, 0.0 ], [ -44.13428651118916, -2.481250035199472, 0.0 ] ] } }
+]
+}

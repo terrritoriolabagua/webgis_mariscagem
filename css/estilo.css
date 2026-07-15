@@ -1,0 +1,1500 @@
+/* =======================
+GERAL
+======================= */
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+html,body{
+
+height:100%;
+
+}
+
+/* =======================
+CABEÇALHO
+======================= */
+
+#cabecalho{
+
+background:#ffffff;
+
+border-bottom:3px solid #006633;
+
+padding:10px;
+
+}
+
+#logos{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+margin-bottom:10px;
+
+flex-wrap:wrap;
+
+}
+
+#logos img{
+
+height:60px;
+
+}
+
+#titulo{
+
+text-align:center;
+
+}
+
+#titulo h1{
+
+font-size:28px;
+
+color:#004d40;
+
+margin-bottom:5px;
+
+}
+
+#titulo h2{
+
+font-size:17px;
+
+font-weight:normal;
+
+color:#444;
+
+margin-bottom:8px;
+
+}
+
+#titulo p{
+
+font-size:15px;
+
+font-weight:bold;
+
+color:#006633;
+
+}
+
+/* =======================
+CONTEÚDO
+======================= */
+
+#conteudo{
+
+display:flex;
+
+height:calc(100vh - 70px);
+
+}
+
+/* =======================
+PAINEL
+======================= */
+
+#painel{
+
+width:280px;
+
+background:#f4f4f4;
+
+padding:20px;
+
+overflow:auto;
+
+border-right:1px solid #ccc;
+
+}
+
+#painel h3{
+
+margin-bottom:15px;
+
+color:#006633;
+
+}
+
+/* =======================
+MAPA
+======================= */
+
+#map{
+
+flex:1;
+
+height:100%;
+
+width:100%;
+
+}
+
+/* =======================
+RODAPÉ
+======================= */
+
+footer{
+
+background:#006633;
+
+color:white;
+
+text-align:center;
+
+padding:8px;
+
+font-size:14px;
+
+}
+/* ===========================
+PAINEL DE CAMADAS
+=========================== */
+
+#painel h4{
+
+margin-top:15px;
+
+margin-bottom:10px;
+
+color:#006633;
+
+font-size:16px;
+
+}
+
+#painel label{
+
+display:block;
+
+margin-bottom:8px;
+
+cursor:pointer;
+
+font-size:14px;
+
+}
+
+#painel input{
+
+margin-right:8px;
+
+}
+
+#painel hr{
+
+margin:15px 0;
+
+border:0;
+
+border-top:1px solid #cccccc;
+
+}
+.acoes-camadas{
+
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin-bottom:20px;
+
+}
+
+.acoes-camadas button{
+
+    background:#006633;
+    color:white;
+
+    border:none;
+
+    padding:8px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.acoes-camadas button:hover{
+
+    background:#008844;
+
+}
+/* ===========================
+POP-UPS DO MAPA
+=========================== */
+
+.popup-conteudo {
+
+    min-width: 220px;
+
+    max-width: 320px;
+
+    max-height: 280px;
+
+    overflow-y: auto;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: #333333;
+
+}
+
+.popup-conteudo strong {
+
+    color: #006633;
+
+    font-weight: bold;
+
+}
+
+.leaflet-popup-content {
+
+    margin: 15px;
+
+}
+
+.leaflet-popup-content-wrapper {
+
+    border-radius: 8px;
+
+    border-top: 5px solid #006633;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+
+}
+
+.leaflet-popup-tip {
+
+    background: #ffffff;
+
+}
+/* ===========================
+LEGENDA CARTOGRÁFICA
+=========================== */
+
+.legenda-mapa {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 12px 14px;
+    border-radius: 8px;
+    border-top: 5px solid #006633;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+    min-width: 210px;
+    max-height: 320px;
+    overflow-y: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+.legenda-mapa h4 {
+    margin: 0 0 10px 0;
+    color: #006633;
+    font-size: 16px;
+    text-align: center;
+}
+
+.item-legenda {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 8px;
+}
+
+.simbolo-ponto {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex: 0 0 auto;
+}
+
+.simbolo-poligono {
+    display: inline-block;
+    width: 20px;
+    height: 14px;
+    flex: 0 0 auto;
+}
+
+.simbolo-linha {
+    display: inline-block;
+    width: 28px;
+    height: 0;
+    border-top-width: 4px;
+    border-top-style: solid;
+    flex: 0 0 auto;
+}
+
+.municipios-legenda {
+    background: rgba(217, 217, 217, 0.4);
+    border: 2px solid #444444;
+}
+
+.marisqueiras-legenda {
+    background: #ff3333;
+    border: 2px solid #b30000;
+}
+
+.sindicatos-legenda {
+    background: #66a3ff;
+    border: 2px solid #0033cc;
+}
+
+.tendas-legenda {
+    background: #ffcc99;
+    border: 2px solid #ff6600;
+}
+
+.portos-legenda {
+    background: #00bfff;
+    border: 2px solid #003366;
+}
+
+.fluxo-legenda {
+    border-top-color: #0066ff;
+}
+
+.circuito-legenda {
+    border-top-color: #ff0000;
+}
+
+.circuito-superior-legenda {
+    border-top-color: #800080;
+}
+
+.escoamento-legenda {
+    border-top-color: #009933;
+    border-top-style: dashed;
+}
+/* ===========================
+COORDENADAS DO CURSOR
+=========================== */
+
+.controle-coordenadas {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 6px 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.20);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #333333;
+    white-space: nowrap;
+}
+/* ===========================
+BOTÃO DE EXTENSÃO TOTAL
+=========================== */
+
+#btnExtensaoMapa {
+    position: fixed;
+    top: 230px;
+    right: 20px;
+    z-index: 99999;
+
+    width: 42px;
+    height: 42px;
+
+    display: block;
+
+    border: 2px solid #006633;
+    border-radius: 6px;
+
+    background: #ffffff;
+    color: #006633;
+
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 34px;
+
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+#btnExtensaoMapa:hover {
+    background: #006633;
+    color: #ffffff;
+}
+/* ===========================
+ÍCONES DA LEGENDA
+=========================== */
+
+.icone-legenda {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+
+
+/* ========================================
+CAIXA DE BUSCA DO WEBGIS
+======================================== */
+
+.busca-webgis {
+
+    margin: 10px 0 15px 0;
+
+    padding: 10px;
+
+    background-color: #f4f8f5;
+
+    border: 1px solid #006633;
+
+    border-radius: 6px;
+
+}
+
+.busca-webgis label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #006633;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+}
+
+.linha-busca {
+
+    display: flex;
+
+    width: 100%;
+
+    gap: 5px;
+
+}
+
+#campoBusca {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 8px;
+
+    border: 1px solid #999999;
+
+    border-radius: 4px;
+
+    font-size: 13px;
+
+    outline: none;
+
+}
+
+#campoBusca:focus {
+
+    border-color: #006633;
+
+    box-shadow: 0 0 3px rgba(0, 102, 51, 0.4);
+
+}
+
+#btnBuscar {
+
+    width: 42px;
+
+    min-width: 42px;
+
+    padding: 6px;
+
+    background-color: #006633;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 4px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+}
+
+#btnBuscar:hover {
+
+    background-color: #004d26;
+
+}
+
+#resultadosBusca {
+
+    display: none;
+
+    max-height: 180px;
+
+    margin-top: 8px;
+
+    overflow-y: auto;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 4px;
+
+}
+/* ========================================
+RESULTADOS DA BUSCA
+======================================== */
+
+.item-resultado-busca {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 9px 10px;
+
+    border: none;
+
+    border-bottom: 1px solid #dddddd;
+
+    background: #ffffff;
+
+    color: #333333;
+
+    text-align: left;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+.item-resultado-busca:last-child {
+
+    border-bottom: none;
+
+}
+
+.item-resultado-busca:hover {
+
+    background: #eaf4ee;
+
+    color: #006633;
+
+}
+
+.mensagem-busca {
+
+    padding: 10px;
+
+    color: #666666;
+
+    font-size: 13px;
+
+    text-align: center;
+
+}
+
+#resultadosBusca {
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+}
+/* ========================================
+BOTÃO DE IMPRESSÃO
+======================================== */
+
+#btnImprimirMapa {
+
+    position: fixed;
+
+    top: 282px;
+
+    right: 20px;
+
+    z-index: 99999;
+
+    width: 44px;
+
+    height: 44px;
+
+    display: block;
+
+    background: #ffffff;
+
+    color: #006633;
+
+    border: 3px solid #006633;
+
+    border-radius: 6px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+}
+
+#btnImprimirMapa:hover {
+
+    background: #006633;
+
+    color: #ffffff;
+
+}
+/* ========================================
+AJUSTES FINAIS PARA IMPRESSÃO
+======================================== */
+
+@media print {
+
+    @page {
+        size: A4 landscape;
+        margin: 8mm;
+    }
+
+    html,
+    body {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        overflow: visible;
+    }
+
+    #cabecalho {
+        display: block;
+        padding: 5px 8px;
+        border-bottom: 2px solid #006633;
+        page-break-after: avoid;
+    }
+
+    #logos {
+        gap: 10px;
+        margin-bottom: 5px;
+        flex-wrap: nowrap;
+    }
+
+    #logos img {
+        max-width: 90px;
+        height: 34px;
+        object-fit: contain;
+    }
+
+    #titulo h1 {
+        margin-bottom: 3px;
+        font-size: 17px;
+    }
+
+    #titulo h2 {
+        margin-bottom: 3px;
+        font-size: 10px;
+        line-height: 1.25;
+    }
+
+    #titulo p {
+        font-size: 9px;
+    }
+
+    #painel,
+#btnAlternarPainel,
+#btnExtensaoMapa,
+#btnImprimirMapa,
+#btnSobreProjeto,
+#modalSobreProjeto,
+footer,
+.leaflet-control-zoom,
+.leaflet-control-layers,
+.controle-coordenadas {
+    display: none !important;
+}
+
+    #conteudo {
+        display: block;
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    #map {
+        width: 100% !important;
+        height: 145mm !important;
+        margin-top: 3mm;
+        border: 1px solid #444444;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .leaflet-container {
+        background: #ffffff !important;
+    }
+
+    .legenda-mapa {
+        min-width: 170px;
+        max-width: 210px;
+        max-height: none;
+        padding: 8px 10px;
+        overflow: visible;
+        border-top-width: 3px;
+        font-size: 9px;
+        line-height: 1.15;
+    }
+
+    .legenda-mapa h4 {
+        margin-bottom: 6px;
+        font-size: 11px;
+    }
+
+    .item-legenda {
+        gap: 6px;
+        margin-bottom: 4px;
+    }
+
+    .icone-legenda {
+        width: 17px;
+        height: 17px;
+    }
+
+    .simbolo-poligono {
+        width: 17px;
+        height: 11px;
+    }
+
+    .simbolo-linha {
+        width: 22px;
+        border-top-width: 3px;
+    }
+
+    /* ========================================
+    AJUSTES DA ESCALA NA IMPRESSÃO
+    ======================================== */
+
+    .leaflet-control-container {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    .leaflet-bottom {
+        bottom: 4mm !important;
+    }
+
+    .leaflet-left {
+        left: 3mm !important;
+    }
+
+    .leaflet-control-scale {
+        display: block !important;
+        margin-bottom: 0 !important;
+    }
+
+}
+/* ========================================
+BOTÃO DO PAINEL RESPONSIVO
+======================================== */
+
+#btnAlternarPainel {
+    position: fixed;
+    top: 178px;
+    left: 20px;
+    z-index: 99999;
+
+    width: 44px;
+    height: 44px;
+
+    display: none;
+
+    background: #ffffff;
+    color: #006633;
+
+    border: 3px solid #006633;
+    border-radius: 6px;
+
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 34px;
+    text-align: center;
+
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#btnAlternarPainel:hover {
+    background: #006633;
+    color: #ffffff;
+}
+/* ========================================
+RESPONSIVIDADE PARA CELULAR E TABLET
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    #cabecalho {
+        padding: 6px;
+    }
+
+    #logos {
+        gap: 8px;
+        margin-bottom: 6px;
+        flex-wrap: wrap;
+    }
+
+    #logos img {
+        height: 34px;
+        max-width: 80px;
+        object-fit: contain;
+    }
+
+    #titulo h1 {
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    #titulo h2 {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    #titulo p {
+        font-size: 10px;
+    }
+
+    #conteudo {
+        position: relative;
+        display: block;
+        height: calc(100vh - 150px);
+    }
+
+    #map {
+        width: 100%;
+        height: 100%;
+    }
+
+    #painel {
+        position: absolute;
+        top: 0;
+        left: -300px;
+        z-index: 5000;
+
+        width: 280px;
+        height: 100%;
+
+        padding: 18px;
+        overflow-y: auto;
+
+        border-right: 1px solid #cccccc;
+        box-shadow: 3px 0 12px rgba(0, 0, 0, 0.25);
+
+        transition: left 0.3s ease;
+    }
+
+    #painel.painel-aberto {
+        left: 0;
+    }
+
+    #btnAlternarPainel {
+        display: block;
+
+        top: 155px;
+        left: 10px;
+
+        width: 42px;
+        height: 42px;
+
+        z-index: 99999;
+    }
+
+    #btnExtensaoMapa {
+        top: 155px !important;
+        right: 10px !important;
+
+        width: 42px !important;
+        height: 42px !important;
+    }
+
+    #btnImprimirMapa {
+        top: 205px;
+        right: 10px;
+
+        width: 42px;
+        height: 42px;
+    }
+
+    /* ========================================
+    BUSCA
+    ======================================== */
+
+    .busca-webgis {
+        margin-top: 5px;
+        padding: 8px;
+    }
+
+    .busca-webgis label {
+        font-size: 13px;
+    }
+
+    #campoBusca {
+        padding: 9px;
+        font-size: 14px;
+    }
+
+    #btnBuscar {
+        width: 44px;
+        min-width: 44px;
+        height: 40px;
+    }
+
+    #resultadosBusca {
+        max-height: 150px;
+    }
+
+    .item-resultado-busca {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* ========================================
+    BOTÕES E CAMADAS
+    ======================================== */
+
+    .acoes-camadas button {
+        min-height: 40px;
+        font-size: 13px;
+    }
+
+    #painel label {
+        padding: 4px 0;
+        font-size: 14px;
+    }
+
+    #painel input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        vertical-align: middle;
+    }
+
+    /* ========================================
+    LEGENDA
+    ======================================== */
+
+    .legenda-mapa {
+        right: 5px;
+        bottom: 5px;
+
+        min-width: 145px;
+        max-width: 170px;
+        max-height: 180px;
+
+        padding: 7px 8px;
+        font-size: 10px;
+    }
+
+    .legenda-mapa h4 {
+        font-size: 12px;
+    }
+
+    .item-legenda {
+        gap: 5px;
+        margin-bottom: 5px;
+        font-size: 9px;
+    }
+
+    .icone-legenda {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* ========================================
+    CONTROLES DO LEAFLET
+    ======================================== */
+
+    .controle-coordenadas {
+        display: none;
+    }
+
+    .leaflet-control-scale {
+        margin-left: 5px !important;
+        margin-bottom: 5px !important;
+    }
+
+    .leaflet-control-zoom {
+        margin-top: 55px !important;
+    }
+
+    .leaflet-control-layers {
+        margin-top: 5px !important;
+        margin-right: 5px !important;
+    }
+
+    footer {
+        display: none;
+    }
+
+}
+/* ========================================
+BOTÃO SOBRE O PROJETO
+======================================== */
+
+#btnSobreProjeto {
+    position: fixed;
+    top: 334px;
+    right: 20px;
+    z-index: 99999;
+
+    width: 44px;
+    height: 44px;
+
+    display: block;
+
+    background: #ffffff;
+    color: #006633;
+
+    border: 3px solid #006633;
+    border-radius: 6px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#btnSobreProjeto:hover {
+    background: #006633;
+    color: #ffffff;
+}
+
+
+/* ========================================
+JANELA SOBRE O PROJETO
+======================================== */
+
+.modal-sobre {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.60);
+}
+
+.modal-sobre.modal-aberto {
+    display: flex;
+}
+
+.modal-sobre-conteudo {
+    position: relative;
+
+    width: min(760px, 95vw);
+    max-height: 88vh;
+
+    padding: 28px;
+
+    overflow-y: auto;
+
+    background: #ffffff;
+
+    border-radius: 10px;
+    border-top: 6px solid #006633;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+
+    color: #333333;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal-sobre-conteudo h2 {
+    margin: 0 45px 14px 0;
+
+    color: #006633;
+
+    font-size: 24px;
+}
+
+.modal-sobre-conteudo h3 {
+    margin-bottom: 18px;
+
+    color: #004d40;
+
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.modal-sobre-conteudo h4 {
+    margin: 18px 0 6px 0;
+
+    color: #006633;
+
+    font-size: 15px;
+}
+
+.modal-sobre-conteudo p {
+    margin-bottom: 10px;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.modal-sobre-conteudo section {
+    padding-bottom: 8px;
+
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-sobre-conteudo section:last-child {
+    border-bottom: none;
+}
+
+.modal-sobre-conteudo a {
+    color: #006633;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.modal-sobre-conteudo a:hover {
+    text-decoration: underline;
+}
+
+.btn-fechar-sobre {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 36px;
+    height: 36px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #006633;
+    color: #ffffff;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.btn-fechar-sobre:hover {
+    background: #004d26;
+}
+
+
+/* ========================================
+RESPONSIVIDADE PARA CELULAR E TABLET
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    #cabecalho {
+        padding: 6px;
+    }
+
+    #logos {
+        gap: 8px;
+        margin-bottom: 6px;
+        flex-wrap: wrap;
+    }
+
+    #logos img {
+        height: 34px;
+        max-width: 80px;
+        object-fit: contain;
+    }
+
+    #titulo h1 {
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    #titulo h2 {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    #titulo p {
+        font-size: 10px;
+    }
+
+    #conteudo {
+        position: relative;
+        display: block;
+        height: calc(100vh - 150px);
+    }
+
+    #map {
+        width: 100%;
+        height: 100%;
+    }
+
+    #painel {
+        position: absolute;
+        top: 0;
+        left: -300px;
+        z-index: 5000;
+
+        width: 280px;
+        height: 100%;
+
+        padding: 18px;
+        overflow-y: auto;
+
+        border-right: 1px solid #cccccc;
+        box-shadow: 3px 0 12px rgba(0, 0, 0, 0.25);
+
+        transition: left 0.3s ease;
+    }
+
+    #painel.painel-aberto {
+        left: 0;
+    }
+
+    #btnAlternarPainel {
+        display: block;
+
+        top: 155px;
+        left: 10px;
+
+        width: 42px;
+        height: 42px;
+
+        z-index: 99999;
+    }
+
+    #btnExtensaoMapa {
+        top: 155px !important;
+        right: 10px !important;
+
+        width: 42px !important;
+        height: 42px !important;
+    }
+
+    #btnImprimirMapa {
+        top: 205px;
+        right: 10px;
+
+        width: 42px;
+        height: 42px;
+    }
+
+    #btnSobreProjeto {
+        display: block !important;
+        position: fixed !important;
+
+        top: 255px !important;
+        right: 10px !important;
+
+        width: 42px !important;
+        height: 42px !important;
+
+        z-index: 99999 !important;
+
+        font-size: 22px;
+    }
+
+    /* ========================================
+    BUSCA
+    ======================================== */
+
+    .busca-webgis {
+        margin-top: 5px;
+        padding: 8px;
+    }
+
+    .busca-webgis label {
+        font-size: 13px;
+    }
+
+    #campoBusca {
+        padding: 9px;
+        font-size: 14px;
+    }
+
+    #btnBuscar {
+        width: 44px;
+        min-width: 44px;
+        height: 40px;
+    }
+
+    #resultadosBusca {
+        max-height: 150px;
+    }
+
+    .item-resultado-busca {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* ========================================
+    BOTÕES E CAMADAS
+    ======================================== */
+
+    .acoes-camadas button {
+        min-height: 40px;
+        font-size: 13px;
+    }
+
+    #painel label {
+        padding: 4px 0;
+        font-size: 14px;
+    }
+
+    #painel input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        vertical-align: middle;
+    }
+
+    /* ========================================
+    LEGENDA
+    ======================================== */
+
+    .legenda-mapa {
+        right: 5px;
+        bottom: 5px;
+
+        min-width: 145px;
+        max-width: 170px;
+        max-height: 180px;
+
+        padding: 7px 8px;
+        font-size: 10px;
+    }
+
+    .legenda-mapa h4 {
+        font-size: 12px;
+    }
+
+    .item-legenda {
+        gap: 5px;
+        margin-bottom: 5px;
+        font-size: 9px;
+    }
+
+    .icone-legenda {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* ========================================
+    CONTROLES DO LEAFLET
+    ======================================== */
+
+    .controle-coordenadas {
+        display: none;
+    }
+
+    .leaflet-control-scale {
+        margin-left: 5px !important;
+        margin-bottom: 5px !important;
+    }
+
+    .leaflet-control-zoom {
+        margin-top: 55px !important;
+    }
+
+    .leaflet-control-layers {
+        margin-top: 5px !important;
+        margin-right: 5px !important;
+    }
+
+    /* ========================================
+    JANELA SOBRE O PROJETO NO CELULAR
+    ======================================== */
+
+    .modal-sobre {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    .modal-sobre-conteudo {
+        width: 100%;
+        max-height: calc(100vh - 20px);
+
+        margin-top: 10px;
+        padding: 22px 18px;
+
+        border-radius: 8px;
+        border-top-width: 5px;
+    }
+
+    .modal-sobre-conteudo h2 {
+        margin-right: 42px;
+        font-size: 21px;
+    }
+
+    .modal-sobre-conteudo h3 {
+        font-size: 15px;
+        line-height: 1.3;
+    }
+
+    .modal-sobre-conteudo h4 {
+        font-size: 14px;
+    }
+
+    .modal-sobre-conteudo p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .btn-fechar-sobre {
+        top: 10px;
+        right: 10px;
+
+        width: 34px;
+        height: 34px;
+
+        font-size: 16px;
+    }
+
+    footer {
+        display: none;
+    }
+
+}
+

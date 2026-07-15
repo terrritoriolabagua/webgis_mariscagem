@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "Circuito_superior_Produtivo_do_Marisco",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "Name": "Mateus Supermercados - Cohab", "Municipio": "São Luis", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.223337, -2.5367427, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "Name": "Hiper Mateus - Jardim Renascença", "Municipio": "São Luis", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.2884026, -2.5037872, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "Name": "Restaurante O Capote da Raposa", "Municipio": "Raposa", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.1042887, -2.43851, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 4, "Name": "Restaurante Tia Mundoca", "Municipio": "Raposa", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.1043474, -2.4164525, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 5, "Name": "CEASA", "Municipio": "São Luis", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.2694631, -2.5047601, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 6, "Name": "Lagos Bar Raposa", "Municipio": "Raposa", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.1350328, -2.4425899, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 7, "Name": "Emporio Fish Gourmet", "Municipio": "Paço do Lumiar", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.1746816, -2.473725, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 8, "Name": "JDM Gelo e Pescados", "Municipio": "São José de Ribamar", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.1999239, -2.4945589, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 9, "Name": "Condomínio", "Municipio": "Paço do Lumiar", "Pesquisadora": "Milena Boaes" }, "geometry": { "type": "Point", "coordinates": [ -44.0747099, -2.5199612, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": null, "Name": "Restaurante Mirante dos Guarás", "Municipio": "Cedral", "Pesquisadora": "Clara Durans" }, "geometry": { "type": "Point", "coordinates": [ -44.500790971733984, -1.969592753977173, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": null, "Name": "Restaurante", "Municipio": "Cedral", "Pesquisadora": "Clara Durans" }, "geometry": { "type": "Point", "coordinates": [ -44.508136, -2.0057738, 10.0 ] } },
+{ "type": "Feature", "properties": { "fid": null, "Name": "Bar e Restaurante do Joca", "Municipio": "Cedral", "Pesquisadora": "Clara Durans" }, "geometry": { "type": "Point", "coordinates": [ -44.515499639507198, -2.011776105755477, 4.0 ] } },
+{ "type": "Feature", "properties": { "fid": null, "Name": "Arena", "Municipio": "Cedral", "Pesquisadora": "Clara Durans" }, "geometry": { "type": "Point", "coordinates": [ -44.5767618, -1.9716453, 33.0 ] } }
+]
+}

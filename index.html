@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        WebGIS - Circuito Espacial Produtivo do Marisco
+    </title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <link rel="stylesheet"
+          href="css/estilo.css">
+
+</head>
+
+<body>
+    
+<button
+    id="btnAlternarPainel"
+    type="button"
+    title="Abrir ou fechar o painel de camadas"
+    aria-label="Abrir ou fechar o painel de camadas"
+>
+    ☰
+</button>
+
+<button
+    id="btnExtensaoMapa"
+    type="button"
+    title="Voltar para a extensão total dos municípios"
+    aria-label="Voltar para a extensão total dos municípios"
+>
+    ⌂
+</button>
+
+<button
+    id="btnImprimirMapa"
+    type="button"
+    title="Imprimir ou salvar o mapa em PDF"
+>
+    🖨
+</button>
+
+<button
+    id="btnSobreProjeto"
+    type="button"
+    title="Sobre o Projeto"
+    aria-label="Abrir informações sobre o projeto"
+>
+    ⓘ
+</button>
+
+
+<header id="cabecalho">
+    <div
+    id="modalSobreProjeto"
+    class="modal-sobre"
+    aria-hidden="true"
+>
+
+    <div
+        class="modal-sobre-conteudo"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tituloModalSobre"
+    >
+
+        <button
+            id="btnFecharSobre"
+            type="button"
+            class="btn-fechar-sobre"
+            title="Fechar"
+            aria-label="Fechar janela Sobre o Projeto"
+        >
+            ✕
+        </button>
+
+        <h2 id="tituloModalSobre">
+            Sobre o Projeto
+        </h2>
+
+        <h3>
+            Economia Costeira e Circuito Produtivo do Marisco no Maranhão:
+            Existências Femininas e Negras nos Territórios das Águas
+        </h3>
+
+        <p>
+            O projeto busca compreender a dinâmica da economia costeira do
+            Maranhão a partir do circuito produtivo do marisco, considerando
+            as relações sociais, econômicas e territoriais associadas à
+            mariscagem. A pesquisa valoriza os conhecimentos tradicionais,
+            a atuação das mulheres negras nos Territórios das Águas e a
+            produção de informações capazes de contribuir para políticas
+            públicas voltadas às comunidades marisqueiras.
+        </p>
+
+        <section>
+
+            <h4>Financiamento</h4>
+
+            <p>
+                Conselho Nacional de Desenvolvimento Científico e
+                Tecnológico — CNPq
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Instituição responsável</h4>
+
+            <p>
+                Universidade Estadual do Maranhão — UEMA
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Programa de Pós-Graduação</h4>
+
+            <p>
+                Programa de Pós-Graduação em Geografia — PPGEO/UEMA
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Execução do Projeto</h4>
+
+            <p>
+                Grupo de Pesquisa Marielle<br>
+                Território-Água LAB
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Coordenação da Pesquisa</h4>
+
+            <p>
+                <strong>Coordenador:</strong><br>
+                Cristiano Nunes Alves — UEMA
+            </p>
+
+            <p>
+                <strong>Cocoordenação:</strong><br>
+                Lívia Cangiano Antipon — USP<br>
+                Sílvia Aguião Rodrigues — AFROCEBRAP
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Equipe de Pesquisa</h4>
+
+            <p>
+                Elton Lindoso; Clara Durans; Felipe Desiderio; Milena Boaes;
+                Vanessa Rêgo; Ashley Gonçalves; Ana Beatriz Oliveira;
+                José Arilson Souza; Priscila Aguiar; Wanderson Fereira;
+                Zeliane Costa; Celso Ferreira; Claudio Castro;
+                Vinicius Aguiar; Suela Simone; Kassimira da Silva;
+                Elayne Veloso.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h4>Desenvolvimento do WebGIS</h4>
+
+            <p>
+                Edelson Maciel — Território-Água LAB
+            </p>
+
+        </section>
+
+        <section>
+
+    <h4>Fontes cartográficas e de dados</h4>
+
+    <p>
+        <strong>Limites municipais e bases territoriais:</strong><br>
+        Instituto Brasileiro de Geografia e Estatística — IBGE, 2025.
+    </p>
+
+    <p>
+        <strong>Mapa-base vetorial:</strong><br>
+        OpenStreetMap e colaboradores.
+    </p>
+
+    <p>
+        <strong>Imagem de satélite:</strong><br>
+        ESRI World Imagery, Maxar, Earthstar Geographics e colaboradores.
+    </p>
+
+    <p>
+        <strong>Dados temáticos:</strong><br>
+        Dados de campo, levantamentos, sistematizações e produtos cartográficos
+        elaborados no âmbito do projeto de pesquisa.
+    </p>
+
+    <p>
+        <strong>Ano de elaboração do WebGIS:</strong><br>
+        2026.
+    </p>
+
+</section>
+
+        <section>
+
+            <h4>Comunicação</h4>
+
+            <p>
+                <a href="mailto:projetomariscagemcnpq@gmail.com">
+                    projetomariscagemcnpq@gmail.com
+                </a>
+            </p>
+
+        </section>
+        <section>
+
+    <h4>Informações Cartográficas</h4>
+
+    <p>
+        <strong>Sistema de Referência:</strong><br>
+        World Geodetic System 1984 — WGS 84
+    </p>
+
+    <p>
+        <strong>Código EPSG:</strong><br>
+        EPSG: 4326
+    </p>
+
+    <p>
+        <strong>Sistema de Coordenadas:</strong><br>
+        Coordenadas geográficas — latitude e longitude
+    </p>
+
+    <p>
+        <strong>Formato dos dados vetoriais:</strong><br>
+        GeoJSON
+    </p>
+
+    <p>
+        <strong>Biblioteca de mapeamento:</strong><br>
+        Leaflet
+    </p>
+
+    
+
+</section>
+
+        <section>
+
+            <h4>Período do Projeto</h4>
+
+            <p>
+                2024–2027
+            </p>
+
+        </section>
+
+    </div>
+
+</div>
+
+    <div id="logos">
+
+        <img src="imagens/logos/logo_cnpq.svg"
+             alt="CNPq">
+
+        <img src="imagens/logos/logo_45anosuema.svg"
+             alt="UEMA 45 anos">
+
+        <img src="imagens/logos/logo_UEMA_horizontal.svg"
+             alt="UEMA">
+
+        <img src="imagens/logos/logo_ppgeo.svg"
+             alt="PPGEO">
+
+        <img src="imagens/logos/logo_marielle.svg"
+             alt="Grupo Marielle">
+
+        <img src="imagens/logos/logolabagua.svg"
+             alt="Território-Água LAB">
+
+        <img src="imagens/logos/logocebrap.svg"
+             alt="CEBRAP">
+
+    </div>
+
+    <div id="titulo">
+
+        <h1>
+            CIRCUITO ESPACIAL PRODUTIVO DO MARISCO
+        </h1>
+
+        <h2>
+
+            Economia Costeira e Circuito Produtivo do Marisco no Maranhão:
+            Existências Femininas e Negras nos Territórios das Águas
+
+        </h2>
+
+        <p>
+
+            Desenvolvimento WebGIS:
+            Território-Água LAB
+
+        </p>
+
+    </div>
+
+</header>
+
+<div id="conteudo">
+    <aside id="painel">
+
+    <h3>CAMADAS</h3>
+
+    
+
+    <div class="busca-webgis">
+
+        <label for="campoBusca">
+            Buscar no mapa
+        </label>
+
+        <div class="linha-busca">
+
+            <input
+                type="text"
+                id="campoBusca"
+                placeholder="Digite um nome, município ou local"
+                autocomplete="off"
+            >
+
+            <button
+                id="btnBuscar"
+                type="button"
+                title="Buscar"
+                aria-label="Buscar no mapa"
+            >
+                🔎
+            </button>
+
+        </div>
+
+        <div id="resultadosBusca"></div>
+
+    </div>
+
+   
+
+    <div class="acoes-camadas">
+
+        <button id="btnLigarTudo">
+            ✓ Ligar Todas
+        </button>
+
+        <button id="btnDesligarTudo">
+            ✗ Desligar Todas
+        </button>
+
+    </div>
+
+    <h4>🗺 Base Cartográfica</h4>
+
+    <label>
+        <input type="checkbox" id="chkMunicipios" checked>
+        Municípios
+    </label>
+
+    <hr>
+
+    <h4>🦀 Produção</h4>
+
+    <label>
+        <input type="checkbox" id="chkMarisqueiras" checked>
+        Marisqueiras
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkLocaisMariscagem" checked>
+        Locais de Mariscagem
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkLocaisCapacitacao" checked>
+        Locais de Capacitação
+    </label>
+
+    <hr>
+
+    <h4>⚓ Infraestrutura</h4>
+
+    <label>
+        <input type="checkbox" id="chkPortos" checked>
+        Portos
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkSindicatos" checked>
+        Sindicatos
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkLojaPesca" checked>
+        Loja de Pesca
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkTendas" checked>
+        Tendas
+    </label>
+
+    <hr>
+
+    <h4>🚚 Circuitos</h4>
+
+    <label>
+        <input type="checkbox" id="chkFluxoPaco" checked>
+        Fluxo Paço
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkCircuitoMarisco" checked>
+        Circuito Marisco
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkCircuitoProdutivo00" checked>
+        Circuito Produtivo 00
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkCircuitoProdutivo01" checked>
+        Circuito Produtivo 01
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkCircuitoSuperior" checked>
+        Circuito Superior
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkCircuitoForaRaposa" checked>
+        Circuito Fora Raposa
+    </label>
+
+    <hr>
+
+    <h4>📊 Outras Camadas</h4>
+
+    <label>
+        <input type="checkbox" id="chkTecnicas" checked>
+        Técnicas
+    </label>
+
+    <label>
+        <input type="checkbox" id="chkEscoamento" checked>
+        Escoamento da Produção
+    </label>
+
+</aside>
+<div id="map"></div>
+
+
+</div>
+
+<footer>
+
+Projeto financiado pelo CNPq • Universidade Estadual do Maranhão • PPGEO/UEMA
+
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="js/mapa.js"></script>
+
+</body>
+
+</html>

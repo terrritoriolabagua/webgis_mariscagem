@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "sindicatos",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4989" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "Name": "Colônia de Pescadores zona 12", "município": "Felipe Desiderio e Vanessa Rêgo", "Pesquisadoras de campo": "Paço do Lumiar" }, "geometry": { "type": "Point", "coordinates": [ -44.086660197952369, -2.530685495617723, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "Name": "Sindicado dos pescadores e marisqueiras.", "município": "Felipe Desiderio e Vanessa Rêgo", "Pesquisadoras de campo": "Paço do Lumiar" }, "geometry": { "type": "Point", "coordinates": [ -44.081542041167587, -2.527719791841588, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "Name": "Sindicato dos pescadores 2025-05-07 15:49:27", "município": "Cedral", "Pesquisadoras de campo": "Clara Durans e  ⁠Ashley Gonçalves" }, "geometry": { "type": "Point", "coordinates": [ -44.515455338892899, -2.00804238577069, 30.0 ] } },
+{ "type": "Feature", "properties": { "fid": 4, "Name": "Sindicato dos Pescadores de Cedral -05-09 10:26:51", "município": "Cedral", "Pesquisadoras de campo": "Clara Durans e  ⁠Ashley Gonçalves" }, "geometry": { "type": "Point", "coordinates": [ -44.5329064, -2.0014405, 27.0 ] } },
+{ "type": "Feature", "properties": { "fid": 5, "Name": "Colônia 2025-05-07 15:54:00", "município": "Cedral", "Pesquisadoras de campo": "Clara Durans e  ⁠Ashley Gonçalves" }, "geometry": { "type": "Point", "coordinates": [ -44.514333056663929, -2.006994581395496, 44.0 ] } },
+{ "type": "Feature", "properties": { "fid": 6, "Name": "Festa do Pescador", "município": "Cedral", "Pesquisadoras de campo": "Clara Durans e  ⁠Ashley Gonçalves" }, "geometry": { "type": "Point", "coordinates": [ -44.5341418, -2.002981, 0.0 ] } }
+]
+}

@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "tendas_Marisqueiras",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "Name": "Tenda Maria José", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.098804, -2.4535925, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "Name": "Tenda da Carol", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.0909862, -2.442562, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "Name": "Tenda da Francinete", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.0910026, -2.442487, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 4, "Name": "Tenda da Tereza", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.0909919, -2.4425218, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 5, "Name": "Tenda de Apoio das marisqueiras", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.1016582, -2.4639373, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 6, "Name": "Tenda da família de Adriele", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.0991196, -2.4536934, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 7, "Name": "Casa do Mague Mojó", "pesquisadora": "Milena Boaes", "municipios": "Raposa" }, "geometry": { "type": "Point", "coordinates": [ -44.061147, -2.5006861, 0.0 ] } }
+]
+}
